@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LAB INDEX // cyber practice radar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <header class="top">
+      <div class="brand">
+        <span class="brand-glyph">▌</span>
+        <div>
+          <p class="brand-kicker">open source · practice map</p>
+          <h1>LAB INDEX</h1>
+        </div>
+      </div>
+      <p class="tagline">Les terrains d'entrainement cyber, tries pour ceux qui veulent casser des boites (legalement).</p>
+    </header>
+
+    <section class="controls">
+      <label class="search">
+        <span>search</span>
+        <input id="q" type="search" placeholder="tryhackme, root-me, web, free..." autocomplete="off" />
+      </label>
+
+      <div class="filters" id="filters"></div>
+
+      <div class="meta-row">
+        <span id="count">0 labs</span>
+        <span id="clock">00:00:00</span>
+      </div>
+    </section>
+
+    <main id="grid" class="grid"></main>
+
+    <footer class="foot">
+      <p>Hack educatif only. Pas d'attaque hors lab. Si un lien meurt, ouvre une issue.</p>
+      <p><a href="https://github.com/toriyama237/lab-index" target="_blank" rel="noreferrer">github.com/toriyama237/lab-index</a></p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
